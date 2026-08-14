@@ -2,7 +2,7 @@
 
 A segmented, enterprise-style network security monitoring environment built end-to-end on Microsoft Azure — designed, deployed, and validated hands-on to simulate the network architecture and monitoring practices used by real-world Security Operations Centers (SOCs).
 
-**Author:** Yash Paghada
+**Author:** Anmol Darve
 **Platform:** Microsoft Azure · Microsoft Sentinel · Microsoft Defender
 
 ---
